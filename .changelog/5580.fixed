@@ -1,0 +1,2 @@
+﻿Fix `abort_with_status()` in sync and async gRPC server interceptors to record `rpc.grpc.status_code` and span status
+([#5580](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5580))
